@@ -1,0 +1,8 @@
+{
+  "name": "Nama Model",
+  "desc": "Satu kalimat tentang modelnya.",
+  "author": { "name": "Nama kamu", "url": "https://github.com/username" },
+  "license": "CC0-1.0",
+  "source": "Karya asli, dibuat di Blender.",
+  "tags": ["rumah", "perabot"]
+}

@@ -1,0 +1,22 @@
+name: Laporkan model
+description: Model melanggar hak cipta, meniru karya orang, atau tidak pantas
+title: "Laporan: "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model yang dilaporkan
+      description: Tempel link dari galeri atau nama foldernya.
+    validations:
+      required: true
+  - type: textarea
+    id: alasan
+    attributes:
+      label: Apa masalahnya?
+    validations:
+      required: true
+  - type: textarea
+    id: bukti
+    attributes:
+      label: Link karya asli atau bukti lain
+      description: Issue ini terbuka untuk umum, jadi jangan tulis data pribadi.

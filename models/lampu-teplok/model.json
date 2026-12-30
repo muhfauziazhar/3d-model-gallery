@@ -1,0 +1,10 @@
+{
+  "name": "Lampu Teplok",
+  "desc": "Lampu minyak dengan semprong kaca, sumbu menyala, dan dudukan kuningan.",
+  "author": { "name": "3D Model Gallery", "url": "https://github.com/muhfauziazhar/3d-model-gallery" },
+  "license": "CC0-1.0",
+  "source": "Karya asli untuk project ini, dibuat lewat kode dengan bantuan AI (Claude).",
+  "tags": ["rumah", "lampu"],
+  "stage": "#b7a3b8",
+  "view": { "yaw": 24, "pitch": 12 }
+}
