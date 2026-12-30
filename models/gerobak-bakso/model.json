@@ -1,0 +1,14 @@
+{
+  "name": "Gerobak Bakso",
+  "desc": "Gerobak dorong kayu lengkap dengan panci, etalase, dan tumpukan mangkok.",
+  "author": { "name": "3D Model Gallery", "url": "https://github.com/muhfauziazhar/3d-model-gallery" },
+  "license": "CC0-1.0",
+  "source": "Karya asli untuk project ini, dibuat lewat kode dengan bantuan AI (Claude).",
+  "tags": ["kendaraan", "makanan", "jalanan"],
+  "stage": "#e3bf72",
+  "view": { "yaw": -34, "pitch": 14 },
+  "parts": [
+    { "name": "Etalase", "desc": "Rak kaca isi bakso, mi, dan sawi.", "at": [-0.27, 1.28, 0.3], "size": 1.05 },
+    { "name": "Panci", "desc": "Panci kuah logam dengan tutup.", "at": [0.46, 1.2, 0], "size": 0.75 }
+  ]
+}

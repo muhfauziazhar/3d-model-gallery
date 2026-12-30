@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Model Gallery</title>
+<meta name="description" content="Library model 3D gratis berlisensi CC0. Lihat langsung di browser, unduh, dan pakai untuk apa saja.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Hanken+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<main id="home">
+  <header id="top">
+    <h1>3D Model Gallery</h1>
+    <p>Model 3D gratis berlisensi CC0. Pakai untuk apa saja, tanpa izin dan tanpa kredit.</p>
+    <a class="btn" href="https://github.com/muhfauziazhar/3d-model-gallery/blob/main/CONTRIBUTING.md">Kirim modelmu</a>
+  </header>
+  <form id="find" role="search">
+    <label class="sr" for="q">Cari model</label>
+    <input id="q" type="search" placeholder="Cari model" autocomplete="off">
+    <div id="tags" role="group" aria-label="Saring menurut tag"></div>
+  </form>
+  <p id="status" role="status">Memuat daftar model</p>
+  <div id="list"></div>
+</main>
+
+<section id="viewer" hidden aria-label="Penampil 3D">
+  <img id="poster" alt="">
+  <div id="stage" tabindex="0" role="application" aria-label="Model 3D. Tombol panah untuk memutar, plus dan minus untuk zoom."></div>
+  <div id="marks" class="off"><svg aria-hidden="true"></svg></div>
+  <div id="head">
+    <div id="bar">
+      <button id="back" class="quiet"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Galeri</button>
+      <span class="gap"></span>
+      <button id="prev" class="icon" aria-label="Model sebelumnya"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="next" class="icon" aria-label="Model berikutnya"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <h2 id="title" aria-live="polite"></h2>
+    <p id="text"></p>
+  </div>
+  <div id="foot">
+    <p id="msg" role="status"></p>
+    <p id="credit"><a id="author"></a><span id="facts"></span></p>
+    <div id="tools">
+      <button id="retry" class="solid" hidden>Muat ulang model</button>
+      <button id="pprev" class="icon" aria-label="Bagian sebelumnya" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="whole" class="solid" hidden>Lihat utuh</button>
+      <button id="pnext" class="icon" aria-label="Bagian berikutnya" hidden><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <a id="download" class="btn solid" download>Unduh GLB</a>
+      <button id="spin" aria-pressed="false" hidden>Putar</button>
+      <button id="reset" hidden>Reset</button>
+    </div>
+  </div>
+  <div id="load"></div>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
